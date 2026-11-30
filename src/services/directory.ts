@@ -58,6 +58,8 @@ const entries:Restaurant[]=[
 {id:'dir-casa-lahori',name:'Casa Lahori',location:{lat:33.02005124,lng:-117.07267633},address:'11975 Bernardo Plaza Dr, San Diego, CA 92128',cuisine:'Pakistani',area:'Rancho Bernardo',halalStatus:'fully_halal',halalNote:'No alcohol served.',source:'directory'},
 // La Mesa
 {id:'dir-shawarma-guys-la-mesa',name:'Shawarma Guys',location:{lat:32.77925907,lng:-117.0183018},address:'5525 Jackson Dr #B, La Mesa, CA 91942',cuisine:'Middle Eastern',area:'La Mesa',halalStatus:'fully_halal',source:'directory'},
+// Lemon Grove
+{id:'dir-giant-pizza-lemon-grove',name:'Giant Pizza & Deli',location:{lat:32.74251,lng:-117.02719},address:'7965 Broadway, Lemon Grove, CA 91945',cuisine:'Other',area:'Lemon Grove',halalStatus:'halal_options',halalNote:'Displays a halal certification logo; halal meatballs, Philly cheesesteak and Canadian bacon listed as halal. Confirm other meats at the counter.',source:'directory'},
 // El Cajon
 {id:'dir-mal-al-sham',name:'Mal Al Sham',location:{lat:32.79517534,lng:-116.95750417},address:'388 E Main St, El Cajon, CA 92020',cuisine:'Middle Eastern',area:'El Cajon',halalStatus:'fully_halal',source:'directory'},
 {id:'dir-kabul-kabob',name:'Kabul Kabob House',location:{lat:32.79455304,lng:-116.93909346},address:'1255 E Main St, El Cajon, CA 92021',cuisine:'Afghan',area:'El Cajon',halalStatus:'fully_halal',source:'directory'},
