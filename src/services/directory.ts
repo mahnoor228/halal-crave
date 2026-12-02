@@ -18,7 +18,6 @@ const entries:Restaurant[]=[
 {id:'dir-kebab-shop-lajolla',name:'The Kebab Shop',location:{lat:32.86679551,lng:-117.23130577},address:'8657 Villa La Jolla Dr, La Jolla, CA 92037',cuisine:'Mediterranean',area:'La Jolla',halalStatus:'halal_options',halalNote:'Halal carved lamb and beef only; chicken is not halal here.',source:'directory'},
 {id:'dir-ikes',name:"Ike's Love & Sandwiches",location:{lat:32.86690013,lng:-117.23123123},address:'8657 Villa La Jolla Dr, Ste 101, La Jolla, CA 92037',cuisine:'American',area:'La Jolla',halalStatus:'halal_options',halalNote:'Halal chicken sandwiches only.',source:'directory'},
 // UTC / University City
-{id:'dir-royal-halal',name:'Royal Halal',location:{lat:32.8703419,lng:-117.21042155},address:'4545 La Jolla Village Dr, Ste FC 5, San Diego, CA 92122',cuisine:'Indian',area:'UTC / University City',halalStatus:'fully_halal',halalNote:'Verify at the counter; limited public confirmation.',source:'directory'},
 {id:'dir-amardeen',name:'Amardeen Lebanese and Mediterranean Cuisine',location:{lat:32.86765384,lng:-117.20582231},address:'8915 Towne Centre Dr, San Diego, CA 92122',cuisine:'Mediterranean',area:'UTC / University City',halalStatus:'fully_halal',halalNote:'Alcohol is served on site.',source:'directory'},
 // Clairemont
 {id:'dir-aladdin',name:'Aladdin Mediterranean Restaurant',location:{lat:32.83470545,lng:-117.1754582},address:'5420 Clairemont Mesa Blvd, San Diego, CA 92117',cuisine:'Mediterranean',area:'Clairemont',halalStatus:'fully_halal',halalNote:'Alcohol is served on site.',source:'directory'},
