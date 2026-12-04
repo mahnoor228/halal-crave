@@ -22,7 +22,7 @@ const entries:Restaurant[]=[
 // Clairemont
 {id:'dir-aladdin',name:'Aladdin Mediterranean Restaurant',location:{lat:32.83470545,lng:-117.1754582},address:'5420 Clairemont Mesa Blvd, San Diego, CA 92117',cuisine:'Mediterranean',area:'Clairemont',halalStatus:'fully_halal',halalNote:'Alcohol is served on site.',source:'directory'},
 {id:'dir-mikes-red-tacos',name:"Mike's Red Tacos",location:{lat:32.8215765,lng:-117.18356047},address:'4310 Genesee Ave, Ste 105, San Diego, CA 92117',cuisine:'Mexican',area:'Clairemont',halalStatus:'halal_options',halalNote:'Halal beef only.',source:'directory'},
-{id:'dir-pad-thai-stand',name:'The Pad Thai Stand',location:{lat:32.80827417,lng:-117.16019869},address:'3520 Ashford St, Unit A1, San Diego, CA 92111',cuisine:'Thai',area:'Clairemont',halalStatus:'halal_options',halalNote:'Chicken usually halal; confirm that day.',source:'directory'},
+{id:'dir-pad-thai-stand',name:'The Pad Thai Stand',location:{lat:32.80827417,lng:-117.16019869},address:'3520 Ashford St, Unit A1, San Diego, CA 92111',cuisine:'Thai',area:'Clairemont',halalStatus:'halal_options',halalNote:'Google Maps listing says \"Serves halal food\"; halal chicken per reviews. Confirm at the counter.',source:'directory'},
 // Hillcrest
 {id:'dir-halal-guys',name:'The Halal Guys',location:{lat:32.74750602,lng:-117.16016127},address:'3825 Fifth Ave, San Diego, CA 92103',cuisine:'Middle Eastern',area:'Hillcrest',halalStatus:'fully_halal',source:'directory'},
 {id:'dir-tandoori-hut',name:'Tandoori Hut',location:{lat:32.74801322,lng:-117.16061672},address:'3890 5th Ave, San Diego, CA 92103',cuisine:'Indian',area:'Hillcrest',halalStatus:'fully_halal',halalNote:'Alcohol is served on site.',source:'directory'},
